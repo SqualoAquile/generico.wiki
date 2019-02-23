@@ -1,3 +1,3 @@
 [Configuração ](#)<br>
-[Instalação ](#)
+[Instalação ](#)<br>
 [Módulo de Cadastros](#)
