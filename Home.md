@@ -1,1 +1,1 @@
-Welcome to the generico wiki!
+Aprenda como funciona nosso software ERP
